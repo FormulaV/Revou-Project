@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Todo List</h1>
+
+    <!-- INPUT AREA -->
+    <div class="input-group">
+      <input type="text" id="todo-input" placeholder="Add a todo..." />
+      <input type="date" id="date-input" />
+      <button id="add-btn">+</button>
+    </div>
+
+    <!-- ACTION BAR -->
+    <div class="action-bar">
+      <select id="filter-todo">
+        <option value="all">FILTER</option>
+        <option value="completed">Completed</option>
+        <option value="uncompleted">Uncompleted</option>
+      </select>
+      <button id="delete-all">DELETE ALL</button>
+    </div>
+
+    <!-- TABLE -->
+    <table>
+      <thead>
+        <tr>
+          <th>TASK</th>
+          <th>DUE DATE</th>
+          <th>STATUS</th>
+          <th>ACTIONS</th>
+        </tr>
+      </thead>
+      <tbody id="todo-list">
+        <tr class="empty">
+          <td colspan="4">No task found</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+
+</html>
